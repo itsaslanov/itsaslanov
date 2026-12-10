@@ -10,7 +10,7 @@ I build web products end to end, from the Figma file to the deployed app.
   <tr>
     <td width="50%" valign="top">
       <a href="https://oaziz.cc">
-        <img src="https://ipwokmwbmpuksbuovbcx.supabase.co/storage/v1/object/public/portfolio-images/works/1794904548107-4db21280-4049-4c90-a37f-2b0681fde890.png" v2" width="100%">
+        <img src="https://ipwokmwbmpuksbuovbcx.supabase.co/storage/v1/object/public/portfolio-images/works/1794904548107-4db21280-4049-4c90-a37f-2b0681fde890.png" width="100%" height="200px">
       </a>
       <h4><a href="https://oaziz.cc">oaziz.cc v2 ↗</a></h4>
       Full UI/UX redesign of my portfolio, from research to build.
@@ -20,7 +20,7 @@ I build web products end to end, from the Figma file to the deployed app.
     </td>
     <td width="50%" valign="top">
       <a href="https://myspeak.team">
-        <img src="https://ipwokmwbmpuksbuovbcx.supabase.co/storage/v1/object/public/portfolio-images/works/1794940843810-c5ccda4e-40aa-4a43-ad45-55da3359665e.png" alt="myspeak.team voice room" width="100%">
+        <img src="https://ipwokmwbmpuksbuovbcx.supabase.co/storage/v1/object/public/portfolio-images/works/1794940843810-c5ccda4e-40aa-4a43-ad45-55da3359665e.png" alt="myspeak.team voice room" width="100%" height="200px">
       </a>
       <h4><a href="https://myspeak.team">myspeak.team ↗</a></h4>
       Real-time browser voice rooms for gamers. Designed, built and deployed solo.
