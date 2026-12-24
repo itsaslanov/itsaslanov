@@ -2,7 +2,7 @@
 
 I'm a full-stack developer and UI/UX designer based in Busan. I sketch an idea in Figma first, then build it (:
 
-I graduated from BUFS (Business Administration) in 2026, and I'm currently open to work.
+I graduated from BUFS (Business Administration) in 2026, and I'm currently looking for a developer job in Korea.
 
 [Portfolio](https://oaziz.cc) &nbsp;/&nbsp; [Behance](https://www.behance.net/itsaslanov) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/itsaslanov/)
 
