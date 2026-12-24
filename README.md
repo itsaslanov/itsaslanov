@@ -1,44 +1,45 @@
 # Hi, I'm Azizbek 👋
 
-I'm a full-stack developer and UI/UX designer in Busan, and the founder of Myspeak.<br>
-I like taking an idea from a Figma sketch to a product that people like us actually use :)
+I'm a full-stack developer and UI/UX designer based in Busan. I sketch an idea in Figma first, then build it and put it online myself.
 
-🌐 [Portfolio](https://oaziz.cc) &nbsp;/&nbsp; 🎙️ [myspeak.team](https://myspeak.team) &nbsp;/&nbsp; 🎨 [Behance](https://www.behance.net/itsaslanov) &nbsp;/&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/itsaslanov/)
+I graduated from BUFS (Business Administration) in 2026, and I'm looking for a developer job in Korea.
+
+[Portfolio](https://oaziz.cc) &nbsp;/&nbsp; [MySpeak](https://myspeak.team) &nbsp;/&nbsp; [Behance](https://www.behance.net/itsaslanov) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/itsaslanov/)
 
 ---
 
-## ⭐ Featured Projects
+## Things I've built
 
-🎙️ [**myspeak**](https://github.com/itsaslanov/myspeak) · [Live](https://myspeak.team) - Founded and built solo: real-time voice rooms for gamers,<br>
-with AI noise suppression, and 50+ active users.<br>
-`Next.js` `TypeScript` `Socket.IO` `Agora` `Supabase` `Tailwind CSS` `Buy me a coffee`
+**[MySpeak](https://github.com/itsaslanov/myspeak)** · [Live](https://myspeak.team)<br>
+My own startup: voice chat for gamers in the browser, with no download and no account, and it filters out background noise. About 40-50 people visit every day. I built and run all of it myself.<br>
+`React` `Vite` `TypeScript` `Express` `Socket.IO` `Agora` `Supabase`
 
-🥝 [**kiwikorea**](https://github.com/itsaslanov/kiwikorea) · [Live](https://test.oaziz.cc) - A secondhand marketplace for foreigners in Korea.<br>
-Sign up with KakaoTalk or Google and see listings on a Naver map.<br>
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Kakao Login` `Google OAuth` `Naver Maps API`
+**[Kiwi](https://github.com/itsaslanov/kiwikorea)** · [Live](https://test.oaziz.cc)<br>
+A marketplace where foreigners in Korea buy and sell secondhand things. You sign in with KakaoTalk or Google, find items on a Naver map, then chat and make offers. About 20 people use it so far. It has rate limits, an admin reports queue with an audit log, tests, and CI on every pull request.<br>
+`Next.js` `Prisma` `PostgreSQL` `Better Auth` `Naver Maps`
 
-📱 [**scanme**](https://github.com/itsaslanov/scanme) · [Live](https://scan.oaziz.cc) - QR menus for restaurants. Owners write the menu once,<br>
-and every guest reads it in their own language.<br>
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` `Gemini AI translation` `Tailwind CSS`
+**[Oaziz Menu](https://github.com/itsaslanov/scanme)** · [Live](https://scan.oaziz.cc)<br>
+A QR menu for restaurants. The owner writes the menu once, and each guest reads it in their own language. One restaurant uses it. Every change passes CI (lint, 70 tests, typecheck, build) and a protected `main`, and translation use is limited per owner, restaurant and IP.<br>
+`Next.js` `Prisma` `PostgreSQL` `Better Auth` `Gemini API`
 
-💼 [**portfolio**](https://github.com/itsaslanov/portfolio) · [Live](https://oaziz.cc) - A bilingual (EN / 한국어) portfolio<br>
-with a private admin panel and a built-in 3D cover generator.<br>
-`Next.js 16` `Supabase` `Tailwind CSS` `Framer motion` `3D Mockups`
+**[Portfolio](https://github.com/itsaslanov/portfolio)** · [Live](https://oaziz.cc)<br>
+My own site, in English and Korean, with a private admin panel where I edit everything and a small 3D tool that makes the project covers.<br>
+`Next.js 16` `Supabase` `Framer Motion` `Vitest` `GitHub Actions`
 
-🎓 [**campus**](https://github.com/itsaslanov/campus) · [Video](https://youtu.be/C4w-I45eu4I) - Student records system with full CRUD, server-side form validation and an admin panel.<br>
-Built as the Joinus Korea hiring task that earned me the internship.<br>
-`Django 4` `Python` `Bootstrap 5`
+**[campus](https://github.com/itsaslanov/campus)** · [Video](https://youtu.be/C4w-I45eu4I)<br>
+A student records system I built as the hiring task for my Joinus Korea internship. It's what got me the job.<br>
+`Django` `Python` `Bootstrap`
 
-🎨 [**stylesheets**](https://github.com/itsaslanov/stylesheets) (61 stars) - An open-source guide to organizing Sass with partials,<br>
-so styles stay clean and easy to reuse.<br>
+**[stylesheets](https://github.com/itsaslanov/stylesheets)** · 61 stars<br>
+An open-source guide I wrote on organizing Sass with partials.<br>
 `Sass` `SCSS`
 
 ---
 
-## 🛠️ Tech Stack
+## What I work with
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Vue.js, Tailwind CSS, Sass
-- **Backend:** Next.js (API routes), Node.js, Express, Python, Django, Socket.IO, Agora
-- **Database:** PostgreSQL, Prisma, Supabase
-- **DevOps:** CI/CD, Git, GitHub, Render, DNS, SSL, Vitest
+- **Frontend:** TypeScript, React, Next.js, Vite, Vue.js, Tailwind CSS, Sass
+- **Backend:** Node.js, Express, Socket.IO, Python, Django
+- **Data and auth:** PostgreSQL, Prisma, Supabase, Better Auth
+- **DevOps:** GitHub Actions, Vitest, Vercel, Render, DNS, SSL
 - **Design:** Figma, Photoshop
