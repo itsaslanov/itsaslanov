@@ -1,6 +1,6 @@
 # Hi, I'm Azizbek 👋
 
-I'm a full-stack developer and UI/UX designer based in Busan. I sketch an idea in Figma first, then build it and put it online myself.
+I'm a full-stack developer and UI/UX designer based in Busan. I sketch an idea in Figma first, then build it (:
 
 I graduated from BUFS (Business Administration) in 2026, and I'm looking for a developer job in Korea.
 
@@ -8,7 +8,7 @@ I graduated from BUFS (Business Administration) in 2026, and I'm looking for a d
 
 ---
 
-## Things I've built
+## ⭐ Featured projects
 
 **[MySpeak](https://github.com/itsaslanov/myspeak)** · [Live](https://myspeak.team)<br>
 My own startup: voice chat for gamers in the browser, with no download and no account, and it filters out background noise. About 40-50 people visit every day. I built and run all of it myself.<br>
@@ -36,10 +36,10 @@ An open-source guide I wrote on organizing Sass with partials.<br>
 
 ---
 
-## What I work with
+## 🛠️ Tech stack
 
 - **Frontend:** TypeScript, React, Next.js, Vite, Vue.js, Tailwind CSS, Sass
-- **Backend:** Node.js, Express, Socket.IO, Python, Django
+- **Backend:** Node.js, Express, Socket.IO
 - **Data and auth:** PostgreSQL, Prisma, Supabase, Better Auth
 - **DevOps:** GitHub Actions, Vitest, Vercel, Render, DNS, SSL
 - **Design:** Figma, Photoshop
