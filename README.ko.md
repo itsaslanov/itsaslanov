@@ -4,7 +4,7 @@
 
 저는 부산에 사는 풀스택 개발자이자 UI/UX 디자이너입니다. 아이디어를 먼저 Figma로 스케치하고, 그다음에 만듭니다 (:
 
-2026년에 부산외국어대학교(BUFS) 경영학과를 졸업했고, 현재 국내외를 가리지 않고 개발자 일자리를 찾고 있습니다.
+2026년에 부산외국어대학교(BUFS) 경영학과를 졸업했고, 한국에서 개발자로 일할 수 있는 곳을 찾고 있습니다.
 
 [포트폴리오](https://oaziz.cc) &nbsp;/&nbsp; [Behance](https://www.behance.net/itsaslanov) &nbsp;/&nbsp; [LinkedIn](https://www.linkedin.com/in/itsaslanov/)
 
